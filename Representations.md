@@ -1,0 +1,1 @@
+Returns word representations from the model
