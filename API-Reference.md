@@ -1,6 +1,6 @@
 API Reference belongs here
 
 * [[Representations]]
-* [[Similiarities]]
+* [[Similarities]]
 * [[Predictions]]
 * [[Neighbors]]
