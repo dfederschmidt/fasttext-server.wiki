@@ -3,6 +3,6 @@ Welcome to the fasttext-server wiki! This is where the documentation for this sm
 ## Resources
 
 * [API Reference](https://github.com/dfederschmidt/fasttext-server/wiki/API-Reference)
-* [Pyfasttext](https://github.com/vrasneur/pyfasttext)
+* [pyfasttext](https://github.com/vrasneur/pyfasttext)
 * [FastText Github](https://github.com/facebookresearch/fastText)
 * [FastText Homepage](https://fasttext.cc)
