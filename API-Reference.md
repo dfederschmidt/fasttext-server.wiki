@@ -1,4 +1,4 @@
-* [[Info]]
+* [[Information]]
 * [[Representations]]
 * [[Similarities]]
 * [[Predictions]]
