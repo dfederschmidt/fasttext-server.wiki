@@ -9,8 +9,6 @@ Returns information about the deployed model.
   
 * **Success Response:**
 
-  * **Code:** 200 <br />
-    **Content:** 
 ```
 {
   "labels": [
